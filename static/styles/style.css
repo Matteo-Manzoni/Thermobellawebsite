@@ -6344,3 +6344,8 @@ button {
 .form-field textarea {
   border-color: rgba(0, 0, 0, 0.3);
 }
+
+/* Grid gap already spaces the consent row; the old 24px top margin left a hole above it. */
+.contact-form .form-field--checkbox {
+  margin-top: 0;
+}
