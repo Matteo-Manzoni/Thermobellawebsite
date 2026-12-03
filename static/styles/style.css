@@ -6312,3 +6312,35 @@ button {
   gap: var(--space-sm);
   margin-top: var(--space-md);
 }
+
+/* Phone audit 2026-12-03 (390px renders of the live site).
+   1. The form card's implicit grid track took the inputs' min-content width, so
+      fields overflowed the white card by 33px on home and /order/.
+   2. The footer email input rendered at 13.33px: iOS zooms in on focus under 16px.
+   3. Footer links were 26px tall; 44px is the touch guidance.
+   4. Empty fields were hard to see against the white card in daylight. */
+.contact-form,
+.contact-form .form-grid {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+@media (min-width: 641px) {
+  .contact-form .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.newsletter-form input {
+  font-size: 16px;
+}
+
+.footer-links a {
+  padding: 9px 0;
+  margin-bottom: 0;
+}
+
+.form-field input,
+.form-field select,
+.form-field textarea {
+  border-color: rgba(0, 0, 0, 0.3);
+}
