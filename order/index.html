@@ -93,8 +93,8 @@
 
         <section class="page-section page-section--alt" id="demo-request" aria-labelledby="demo-request-title">
       <div class="container section-header">
-        <h2 id="demo-request-title">Tell me about your kitchen</h2>
-        <p>I will call within one working day to arrange a time, and the demo is free with nothing to decide on the day.</p>
+        <h2 id="demo-request-title">Request your free demo</h2>
+        <p>A few quick details. I will call within one working day to arrange a time, and the demo is free with nothing to decide on the day.</p>
       </div>
       <div class="container">
         <form action="https://formspree.io/f/xanpwand" method="POST" class="contact-form order-form" id="order" data-success="Thank you. Your request has reached Isabella and she will call within one working day to arrange your free demo.">
@@ -106,21 +106,21 @@
               <input id="demo-name" name="name" type="text" autocomplete="name" required>
             </div>
             <div class="form-field">
-              <label for="demo-email">Email</label>
-              <input id="demo-email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div class="form-field">
-              <label for="demo-phone">Phone</label>
+              <label for="demo-phone">Phone, for the call</label>
               <input id="demo-phone" name="phone" type="tel" autocomplete="tel" required>
             </div>
-          </div>
-          <div class="form-grid">
             <div class="form-field">
               <label for="demo-postcode">Postcode</label>
               <input id="demo-postcode" name="postcode" type="text" autocomplete="postal-code" placeholder="Your postcode" required>
             </div>
+          </div>
+          <div class="form-grid">
             <div class="form-field">
-              <label for="demo-format">Preferred demo format</label>
+              <label for="demo-email">Email (optional)</label>
+              <input id="demo-email" name="email" type="email" autocomplete="email">
+            </div>
+            <div class="form-field">
+              <label for="demo-format">What would you like?</label>
               <select id="demo-format" name="demo_format" required>
                 <option value="" disabled selected>Please select</option>
                 <option value="in-person">In-person at home</option>
@@ -130,23 +130,6 @@
                 <option value="ready-to-order">I’m ready to order, no demo needed</option>
               </select>
             </div>
-            <div class="form-field">
-              <label for="demo-timing">Preferred timing</label>
-              <select id="demo-timing" name="demo_timing" required>
-                <option value="" disabled selected>Please select</option>
-                <option value="weekday-day">Weekday daytime</option>
-                <option value="weekday-evening">Weekday evening</option>
-                <option value="weekend">Weekend</option>
-              </select>
-            </div>
-          </div>
-          <div class="form-field form-field--full">
-            <label for="demo-guests">Who will join the demo?</label>
-            <input id="demo-guests" name="demo_guests" type="text" placeholder="e.g. Partner, kids, friends">
-          </div>
-          <div class="form-field form-field--full">
-            <label for="demo-notes">Any goals or dietary notes?</label>
-            <textarea id="demo-notes" name="notes" rows="4" placeholder="Tell me about the meals you love, dietary needs, or questions you’d like covered."></textarea>
           </div>
           <div class="form-field form-field--checkbox">
             <input type="checkbox" id="demo-consent" name="consent" value="yes" required>
