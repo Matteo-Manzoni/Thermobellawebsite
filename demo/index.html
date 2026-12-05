@@ -8,8 +8,9 @@
   <link rel="canonical" href="https://thermomixbella.com/demo/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/styles/style.css">
+  <link rel="stylesheet" href="/static/styles/direction.css">
   <link rel="icon" href="/favicon.ico" type="image/x-icon">
   <link rel="shortcut icon" href="/favicon.ico" type="image/x-icon">
   <meta property="og:title" content="How a free Thermomix demo works | Thermomixbella">
@@ -57,7 +58,7 @@
 <body id="top">
   <header class="site-header" data-sticky>
     <div class="container header-container">
-      <a class="brand" href="/">Thermomixbella</a>
+      <a class="brand brand-wordmark" href="/">Thermomixbella</a>
       <nav class="primary-navigation" id="primary-navigation" aria-label="Primary">
         <ul class="nav-list">
           <li><a href="/tm7/">The TM7</a></li>
@@ -83,7 +84,7 @@
     </div>
   </header>
 
-  <main>
+  <main class="home-direction demo-page">
     <nav class="breadcrumb" aria-label="Breadcrumb">
       <div class="container">
         <ol>
@@ -93,18 +94,18 @@
       </div>
     </nav>
 
-    <section class="canon-hero" aria-labelledby="demo-title">
-      <div class="container">
-        <div class="canon-hero__frame">
-          <img width="768" height="1024" src="/static/images/MUM.jpeg" alt="Isabella beside a row of Thermomix machines" style="object-position:center 18%" loading="eager" fetchpriority="high" decoding="async">
-          <div class="canon-hero__scrim"></div>
-          <div class="canon-hero__copy">
+    <section class="demo-hero" aria-labelledby="demo-title">
+      <div class="container hero-layout">
+        <div class="demo-hero__copy">
           <h1 id="demo-title">A free Thermomix demo in Twickenham</h1>
-          <p class="canon-hero__lead">In your own kitchen across South West London, or online anywhere in the UK and Ireland. We cook a real meal, you eat it, and nobody is asked to decide on the day.</p>
-          <div class="canon-hero__actions">
+          <p>In your own kitchen across South West London, or online anywhere in the UK and Ireland. We cook a real meal, you eat it, and nobody is asked to decide on the day.</p>
+          <div class="home-actions">
             <a class="button button-primary" href="/order/">Book a free demo</a>
-            <a class="canon-hero__phone" href="tel:+447391585516">or call 07391 585516</a>
-          </div></div>
+            <a class="button home-contact-button" href="tel:+447391585516"><i class="icon icon-phone" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"></path></svg></i>or call 07391 585516</a>
+          </div>
+        </div>
+        <div class="hero-portrait">
+          <img width="768" height="1024" src="/static/images/MUM.jpeg" alt="Isabella beside a row of Thermomix machines" loading="eager" fetchpriority="high" decoding="async">
         </div>
       </div>
     </section>
@@ -114,28 +115,36 @@
         <div class="qa-group__head">
           <h2 id="demo-quick">The short version</h2>
         </div>
-        <div class="quick-answers">
-          <dl>
-          <dt>How do I book a Thermomix demonstration near me?</dt>
-          <dd>Send Isabella a <a href="/order/">demo request</a> with your name, phone and postcode,
-            or call 07391 585516. She calls back within one working day to arrange a time.</dd>
-          <dt>Who runs it?</dt>
-          <dd>Isabella Spreafico, an independent Thermomix&reg; advisor based in Twickenham,
-            working with Thermomix since 2016.</dd>
-          <dt>Where?</dt>
-          <dd>In person in your own kitchen across South West London, covering
-            <a href="/contact/">27 towns from Twickenham and Richmond to Kingston and
-            Chiswick</a>. Online demos reach anywhere in the UK and Ireland.</dd>
-          <dt>What actually happens?</dt>
-          <dd>We cook a real meal together around what you already eat, you run the machine
-            yourself rather than watching, and then you eat it. Allow around two hours for an
-            in-home visit.</dd>
-          <dt>What does it cost?</dt>
-          <dd>The demo is free and there is no obligation to buy. Vorwerk set the price of the
-            machine and permit no discounting, so a TM7 costs the same from every advisor in
-            the country; the current figures are on the <a href="/how-to-buy/">how to buy page</a>.</dd>
+        <dl class="home-trust demo-facts">
+          <div>
+            <dt><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 6h16v15H4zM8 3v6m8-6v6M4 11h16m-11 5 2 2 4-4"/></svg></span>How do I book a Thermomix demonstration near me?</dt>
+            <dd>Send Isabella a <a href="/order/">demo request</a> with your name, phone and postcode,
+              or call 07391 585516. She calls back within one working day to arrange a time.</dd>
+          </div>
+          <div>
+            <dt><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M18 20H6v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4zM16 8a4 4 0 1 1-8 0 4 4 0 0 1 8 0Z"/></svg></span>Who runs it?</dt>
+            <dd>Isabella Spreafico, an independent Thermomix&reg; advisor based in Twickenham,
+              working with Thermomix since 2016.</dd>
+          </div>
+          <div>
+            <dt><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M19 10c0 5-7 11-7 11s-7-6-7-11a7 7 0 1 1 14 0ZM12 8v4m-2-2h4"/></svg></span>Where?</dt>
+            <dd>In person in your own kitchen across South West London, covering
+              <a href="/contact/">27 towns from Twickenham and Richmond to Kingston and
+              Chiswick</a>. Online demos reach anywhere in the UK and Ireland.</dd>
+          </div>
+          <div>
+            <dt><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="M4 10h16l-1 10H5zM8 10V7a4 4 0 1 1 8 0v3M3 10h18"/></svg></span>What actually happens?</dt>
+            <dd>We cook a real meal together around what you already eat, you run the machine
+              yourself rather than watching, and then you eat it. Allow around two hours for an
+              in-home visit.</dd>
+          </div>
+          <div>
+            <dt><span><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></svg></span>What does it cost?</dt>
+            <dd>The demo is free and there is no obligation to buy. Vorwerk set the price of the
+              machine and permit no discounting, so a TM7 costs the same from every advisor in
+              the country; the current figures are on the <a href="/how-to-buy/">how to buy page</a>.</dd>
+          </div>
         </dl>
-        </div>
       </div>
     </section>
 
