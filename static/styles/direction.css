@@ -195,6 +195,9 @@ body :focus-visible {
 .site-footer .footer-links a,
 .site-header .nav-list a { display: flex; }
 .site-footer .footer-links a { width: fit-content; }
+@media (forced-colors: active) {
+  .home-direction .contact-form select { appearance: auto; background: Field; }
+}
 @media (max-width: 1100px) {
   .site-header .header-actions .header-phone { display: none; }
 }
