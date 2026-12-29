@@ -521,7 +521,7 @@ body :focus-visible {
   .inner-page .canon-hero > .container { width: 100%; padding-inline: clamp(20px, 6vw, 48px); }
 }
 .inner-page .container.section-header { padding-inline: clamp(20px, 6vw, 48px); }
-.inner-page :is(.contact-card, .story-card, .requirements-card, .badge-card, .spec-table-wrapper, .compare-table-wrapper) {
+.inner-page :is(.plan-step, .contact-card, .story-card, .requirements-card, .badge-card, .spec-table-wrapper, .compare-table-wrapper) {
   border: 1px solid var(--home-rule);
   border-radius: 8px;
   box-shadow: none;
