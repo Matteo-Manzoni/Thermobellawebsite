@@ -328,7 +328,7 @@ body :focus-visible {
   letter-spacing: -0.035em;
 }
 
-:is(.order-page, .demo-page) {
+:is(.order-page, .demo-page, .inner-page) {
   --color-surface: var(--home-paper);
   --color-tint-border: var(--home-rule);
   --color-text-muted: var(--home-ink);
@@ -337,33 +337,33 @@ body :focus-visible {
   --color-on-dark: var(--home-paper);
   --text-body-sm: 1rem;
 }
-:is(.order-page, .demo-page) .container {
+:is(.order-page, .demo-page, .inner-page) .container {
   padding-inline: clamp(20px, 6vw, 48px);
 }
-:is(.order-page, .demo-page) .button {
+:is(.order-page, .demo-page, .inner-page) .button {
   border-radius: 999px;
 }
-:is(.order-page, .demo-page) h1 {
+:is(.order-page, .demo-page, .inner-page) h1 {
   margin: 0;
   color: var(--home-forest);
   line-height: 1.05;
   letter-spacing: -0.035em;
   text-wrap: balance;
 }
-:is(.order-page, .demo-page) .breadcrumb {
+:is(.order-page, .demo-page, .inner-page) .breadcrumb {
   padding-block: 2px;
 }
-:is(.order-page, .demo-page) .breadcrumb ol {
+:is(.order-page, .demo-page, .inner-page) .breadcrumb ol {
   align-items: center;
   font-size: 1rem;
 }
-:is(.order-page, .demo-page) .breadcrumb a {
+:is(.order-page, .demo-page, .inner-page) .breadcrumb a {
   display: inline-flex;
   align-items: center;
   min-width: 44px;
   min-height: 44px;
 }
-:is(.order-page, .demo-page) ~ .site-footer .footer-bottom p {
+:is(.order-page, .demo-page, .inner-page) ~ .site-footer .footer-bottom p {
   font-size: 1rem;
 }
 
@@ -454,12 +454,12 @@ body :focus-visible {
   margin: 4px 0 0 37px;
   max-width: 62ch;
 }
-.demo-page .format-card {
+:is(.demo-page, .inner-page) .format-card {
   border: 1px solid var(--home-rule);
   border-radius: 8px;
   box-shadow: none;
 }
-.demo-page .cta-panel {
+:is(.demo-page, .inner-page) .cta-panel {
   background: var(--home-tint);
   color: var(--home-ink);
   border: 1px solid var(--home-rule);
@@ -467,12 +467,65 @@ body :focus-visible {
   gap: 20px;
   padding: clamp(20px, 5vw, 48px);
 }
-.demo-page .cta-panel p {
+:is(.demo-page, .inner-page) .cta-panel p {
   color: var(--home-ink);
 }
 
 @media (max-width: 580px) {
-  :is(.order-page, .demo-page) .container {
+  :is(.order-page, .demo-page, .inner-page) .container {
     width: 100%;
   }
+}
+
+/* Inner pages: photo and words side by side on paper, instead of white text over a dark photo. */
+.inner-page .canon-hero { padding-block: clamp(8px, 2vw, 24px) clamp(20px, 4vw, 48px); border-bottom: 1px solid var(--home-rule); }
+.inner-page .canon-hero__frame {
+  display: grid;
+  gap: clamp(20px, 5vw, 64px);
+  align-items: center;
+  min-height: 0;
+  overflow: visible;
+  background: none;
+  border-radius: 0;
+}
+.inner-page .canon-hero__scrim { display: none; }
+.inner-page .canon-hero__frame img {
+  position: static;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 5 / 4;
+  max-height: 31rem;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.inner-page .canon-hero__copy { position: static; max-width: none; padding: 0; background: none; color: var(--home-ink); }
+.inner-page .canon-hero__copy h1 { color: var(--home-forest); font-size: clamp(2.2rem, 4.6vw, 3.9rem); max-width: none; }
+.inner-page .canon-hero__lead { color: var(--home-ink); max-width: 48ch; font-size: 1.0625rem; }
+.inner-page .canon-hero__phone { color: var(--home-forest); min-height: 44px; display: inline-flex; align-items: center; }
+.inner-page .canon-hero__actions .button-secondary { border: 1px solid var(--home-green); color: var(--home-green); }
+.inner-page .page-section--dark { background: var(--home-tint); color: var(--home-ink); }
+.inner-page :is(.card, .info-card, .price-card, .buy-box, .feature-card, .gallery-card, .plan-card) {
+  border: 1px solid var(--home-rule);
+  border-radius: 8px;
+  box-shadow: none;
+}
+.inner-page img { box-shadow: none; }
+@media (min-width: 860px) {
+  .inner-page .canon-hero__frame { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); }
+  .inner-page .canon-hero__copy { order: -1; }
+}
+.inner-page .page-section--dark :is(h1, h2, h3, h4) { color: var(--home-forest); }
+.inner-page .page-section--dark :is(p, li, dt, dd, td, th) { color: var(--home-ink); }
+.inner-page .page-section--dark :is(p, li, dd, td) > a { color: var(--home-green); }
+@media (max-width: 859px) {
+  .inner-page .canon-hero > .container { width: 100%; padding-inline: clamp(20px, 6vw, 48px); }
+}
+.inner-page .container.section-header { padding-inline: clamp(20px, 6vw, 48px); }
+.inner-page :is(.contact-card, .story-card, .requirements-card, .badge-card, .spec-table-wrapper, .compare-table-wrapper) {
+  border: 1px solid var(--home-rule);
+  border-radius: 8px;
+  box-shadow: none;
+}
+@media (max-width: 580px) {
+  .inner-page .container.section-header { width: 100%; max-width: none; margin-inline: 0; }
 }
