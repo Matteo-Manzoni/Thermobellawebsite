@@ -6349,3 +6349,20 @@ button {
 .contact-form .form-field--checkbox {
   margin-top: 0;
 }
+
+/* Dated price notice: the inline script hides it from 1 January 2027. */
+.price-notice-wrap[hidden] { display: none; }
+.price-notice-wrap { margin-bottom: 28px; }
+.price-bar { padding: 12px 20px; background: #1e4620; text-align: center; }
+.price-bar[hidden] { display: none; }
+.price-bar p { margin: 0; color: #fbfaf7; line-height: 1.5; }
+.price-bar a { color: #fbfaf7; font-weight: 600; text-decoration: underline; }
+.price-notice {
+  padding: 20px;
+  background: #eef3ee;
+  border: 1px solid #ccd8cc;
+  border-radius: 8px;
+}
+.price-notice h3 { margin: 0 0 8px; }
+.price-notice p { margin: 0; }
+.price-notice .button { margin-top: 16px; }
